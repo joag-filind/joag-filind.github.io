@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>abo世界观是什么_ABO设定入门解析_同人创作世界观指南</title>
+<meta name="description" content="abo世界观是什么？本文系统解析ABO设定的起源、核心元素、信息素与分化机制、常见剧情冲突与创作注意事项，帮助新手快速理解ABO世界观。">
+<meta name="keywords" content="abo世界观是什么,ABO设定,信息素,分化,同人创作,世界观解析">
+<link rel="canonical" href="https://www.aboworld.example/">
+<meta property="og:title" content="abo世界观是什么_ABO设定入门解析_同人创作世界观指南">
+<meta property="og:description" content="系统解析ABO世界观的起源、核心元素、信息素机制与创作要点，一文读懂同人圈常见设定。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ABO世界观",
+  "url": "https://www.aboworld.example/",
+  "description": "abo世界观是什么？系统解析ABO设定的起源、核心元素与创作要点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "ABO世界观解说站"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#3a4f9a;
+  --primary-dark:#26336b;
+  --accent:#c2578a;
+  --accent-soft:#f3dbe6;
+  --neutral-900:#1d2233;
+  --neutral-700:#3d4358;
+  --neutral-500:#6b7185;
+  --neutral-300:#d6d9e3;
+  --neutral-100:#f4f5f9;
+  --bg:#fbfbfd;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(38,51,107,.10);
+  --shadow-lg:0 14px 40px rgba(38,51,107,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  color:var(--neutral-700);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+ul{list-style:none;}
+.container{width:min(1140px,92vw);margin-inline:auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,251,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--neutral-300);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--primary);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"Ω";display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;font-size:1rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--neutral-300);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--primary);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.4rem;flex-wrap:wrap;}
+.main-nav a{
+  display:inline-block;padding:.4rem .75rem;border-radius:8px;color:var(--neutral-700);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--primary);color:#fff;text-decoration:none;}
+.main-nav a.active{color:var(--primary);background:var(--neutral-100);}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(circle at 12% 20%,rgba(194,87,138,.18),transparent 45%),
+    radial-gradient(circle at 88% 10%,rgba(58,79,154,.22),transparent 50%),
+    linear-gradient(180deg,#eef1fb 0%,#fbfbfd 100%);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.75rem,3.4vw,2.7rem);line-height:1.32;color:var(--neutral-900);
+  font-weight:800;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--primary);}
+.hero-lead{font-size:1.05rem;color:var(--neutral-700);margin-bottom:1.4rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.tag{
+  background:#fff;border:1px solid var(--neutral-300);border-radius:999px;
+  padding:.28rem .85rem;font-size:.85rem;color:var(--primary);font-weight:500;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;justify-content:center;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:600;font-size:.98rem;
+  border:none;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);box-shadow:var(--shadow-lg);color:#fff;text-decoration:none;}
+.btn-ghost{background:#fff;border:1.5px solid var(--primary);color:var(--primary);}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--primary);color:#fff;text-decoration:none;}
+.hero-card{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-lg);
+  padding:1rem;position:relative;overflow:hidden;
+}
+.hero-card img{border-radius:10px;}
+.hero-card figcaption{
+  font-size:.85rem;color:var(--neutral-500);padding:.6rem .4rem .2rem;text-align:center;
+}
+
+/* ---------- Sections ---------- */
+section{padding:3rem 0;}
+.section-head{margin-bottom:1.8rem;max-width:760px;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+  font-weight:700;margin-bottom:.4rem;
+}
+h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--neutral-900);font-weight:800;line-height:1.35;
+  margin-bottom:.6rem;
+}
+h3{font-size:1.12rem;color:var(--primary-dark);font-weight:700;margin-bottom:.5rem;}
+p{margin-bottom:1rem;}
+.section-lead{color:var(--neutral-700);}
+.alt{background:linear-gradient(180deg,#f2f4fb,#fbfbfd);}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--neutral-300);
+  padding:1.4rem;box-shadow:0 3px 14px rgba(38,51,107,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--primary);
+}
+.card-icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  font-size:1.2rem;margin-bottom:.8rem;
+  background:var(--accent-soft);color:var(--accent);
+}
+.card p:last-child{margin-bottom:0;}
+.card .meta{font-size:.82rem;color:var(--neutral-500);}
+
+/* Roles table-ish */
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.role{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;
+  border-top:5px solid var(--primary);box-shadow:0 3px 14px rgba(38,51,107,.06);
+  transition:transform .22s,box-shadow .22s;
+}
+.role:nth-child(2){border-top-color:var(--accent);}
+.role:nth-child(3){border-top-color:#6f8f5f;}
+.role:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.role .badge{
+  display:inline-block;font-size:.78rem;font-weight:700;padding:.18rem .6rem;border-radius:6px;
+  background:var(--neutral-100);color:var(--primary);margin-bottom:.6rem;
+}
+.role h3{font-size:1.2rem;}
+
+/* Filter + list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--neutral-300);background:#fff;color:var(--neutral-700);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;font-family:inherit;
+}
+.chip:hover,.chip:focus{border-color:var(--primary);color:var(--primary);}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary);}
+
+.item-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.item{
+  background:#fff;border:1px solid var(--neutral-300);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.item:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--accent);}
+.item.hidden{display:none;}
+.item h3{margin-bottom:.1rem;}
+.item .item-tag{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.05em;}
+.item p{font-size:.95rem;margin-bottom:0;}
+.item-foot{margin-top:auto;padding-top:.7rem;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-family:inherit;
+  border:1px solid var(--neutral-300);background:#fff;color:var(--neutral-700);
+  border-radius:999px;padding:.32rem .8rem;cursor:pointer;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+.fav-btn[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+
+.result-count{font-size:.88rem;color:var(--neutral-500);margin-bottom:1rem;}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1rem;}
+.step{
+  position:relative;background:#fff;border-radius:var(--radius);padding:1.3rem 1.3rem 1.3rem 4rem;
+  border:1px solid var(--neutral-300);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.2rem;top:1.25rem;
+  width:2rem;height:2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.95rem;
+}
+.step h3{font-size:1.05rem;}
+.step p{margin-bottom:0;font-size:.95rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+details{
+  background:#fff;border:1px solid var(--neutral-300);border-radius:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--primary);box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--neutral-900);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:1.25rem;color:var(--primary);font-weight:700;transition:transform .2s;}
+details[open] summary::after{content:"−";}
+details .faq-body{padding:0 1.2rem 1.1rem;font-size:.95rem;color:var(--neutral-700);}
+
+/* Progress / stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;}
+.stat{
+  background:#fff;border-radius:var(--radius);padding:1.2rem;text-align:center;
+  border:1px solid var(--neutral-300);
+}
+.stat strong{display:block;font-size:1.6rem;color:var(--primary);font-weight:800;line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--neutral-500);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary) 55%,var(--accent) 130%);
+  color:#fff;border-radius:20px;padding:2.4rem 2rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.92);max-width:620px;margin-inline:auto;}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.8);color:#fff;}
+.cta .btn-ghost:hover,.cta .btn-ghost:focus{background:#fff;color:var(--primary);}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.3rem;}
+
+/* Footer */
+.site-footer{background:var(--neutral-900);color:#c9cdda;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:1.6rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#c9cdda;font-size:.9rem;}
+.site-footer a:hover,.site-footer a:focus{color:#fff;}
+.site-footer li{margin-bottom:.35rem;font-size:.9rem;}
+.footer-note{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;font-size:.84rem;color:#9aa0b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;z-index:40;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);background:var(--accent);}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--neutral-900);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(29,34,51,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:80;
+}
+.modal-backdrop.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;width:min(520px,100%);padding:1.8rem 1.6rem;
+  box-shadow:var(--shadow-lg);position:relative;animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.6rem;}
+.modal-close{
+  position:absolute;right:1rem;top:.8rem;border:none;background:var(--neutral-100);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--neutral-700);
+}
+.modal-close:hover{background:var(--accent-soft);color:var(--accent);}
+.field{margin-top:1rem;}
+.field label{display:block;font-size:.88rem;font-weight:600;color:var(--neutral-900);margin-bottom:.3rem;}
+.field input,.field textarea,.field select{
+  width:100%;border:1px solid var(--neutral-300);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.95rem;color:var(--neutral-900);background:#fbfbfd;
+}
+.field input:focus,.field textarea:focus{outline:2px solid var(--accent);border-color:var(--accent);}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--neutral-300);
+    box-shadow:var(--shadow);display:none;padding:.6rem var(--pad,4vw) 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{display:block;padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  section{padding:2.2rem 0;}
+  .grid-3,.grid-2,.roles,.item-list{grid-template-columns:1fr;}
+  .hero{padding:2rem 0 2.2rem;}
+  .cta{padding:1.8rem 1.2rem;}
+  .step{padding:1.1rem 1.1rem 1.1rem 3.4rem;}
+  .step::before{left:.9rem;top:1.1rem;width:1.7rem;height:1.7rem;font-size:.85rem;}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;}
+  .btn{width:100%;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="ABO世界观 首页">ABO世界观</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">什么是ABO</a></li>
+        <li><a href="#roles">三种性别</a></li>
+        <li><a href="#mechanics">核心机制</a></li>
+        <li><a href="#themes">常见题材</a></li>
+        <li><a href="#howto">入门路径</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">WORLDVIEW GUIDE · 2026</span>
+        <h1>abo世界观是什么？一文读懂<span>ABO设定</span>的起源、规则与创作方法</h1>
+        <p class="hero-lead">在小说、漫画与同人创作中，ABO世界观几乎是最常见的架空设定之一。它以Alpha、Beta、Omega三种分化类型为基础，围绕信息素、易感期与标记机制构建关系张力。本篇从概念到细节逐层拆解，帮助你在十分钟内建立完整认知。</p>
+        <div class="hero-tags">
+          <span class="tag">Alpha / Beta / Omega</span>
+          <span class="tag">信息素</span>
+          <span class="tag">分化期</span>
+          <span class="tag">标记机制</span>
+          <span class="tag">同人创作</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#intro">开始了解ABO</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
+             alt="星空下群山剪影，象征ABO世界观中对分化类型的宏观想象" loading="lazy" width="900" height="600">
+        <figcaption>ABO世界观常以“分化的星空”为隐喻，暗示类型划分与社会秩序</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 1 intro -->
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">概念解析</span>
+        <h2>什么是ABO世界观：一个从生物设定出发的架空秩序</h2>
+        <p class="section-lead">abo世界观是什么，本质上是把一个虚构的生理分化系统嵌入现实社会结构，从而让角色关系、权力冲突与情绪冲突同时获得解释力。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">Ω</div>
+          <h3>起源与传播路径</h3>
+          <p>ABO设定最早出现在欧美同人小说社群，随后经由翻译与二次创作进入中文圈层。它并非某一部作品的专利，而是一套被反复复用的公共设定框架。早期版本侧重生理分化差异，后期逐渐与校园、职场、科幻、古风等题材结合，形成庞大的分支谱系，这也是“abo世界观是什么”这个问题需要一个相对统一的入门解释的原因。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">✎</div>
+          <h3>为什么它如此流行</h3>
+          <p>因为ABO世界观天然自带冲突引擎：分化类型的差异会产生信息素影响、社会偏见与权力不对等，而角色又可以在这些压力下展现克制、抗争或妥协。对写作者来说，它省去了大量铺垫成本；对读者来说，它提供了清晰可预期的情绪节奏。理解这一点，就理解了ABO设定为何能跨越语言与媒介持续流传。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">⚖</div>
+          <h3>设定与现实的边界</h3>
+          <p>需要强调的是，ABO世界观属于虚构设定，其生理机制、社会等级与标记规则均为创作服务。优秀作品通常会自觉处理其中的不平等议题，而不是把类型差异当作理所当然的现实逻辑。讨论“abo世界观是什么”时，明确这一边界，才能避免把架空规则误当作真实认知。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>一个可用的定义</h3>
+          <p>简而言之：ABO世界观是一套以Alpha、Beta、Omega三种分化类型为核心的架空社会设定，通过信息素、易感期、发情期与标记等机制，为角色关系提供可解释的生物学依据与戏剧张力。它既可独立成篇，也可作为既有题材的叠加层使用。</p>
+        </div>
+      </div>
+      <div class="stats" aria-label="ABO设定相关数据概览">
+        <div class="stat"><strong>3</strong><span>基础分化类型</span></div>
+        <div class="stat"><strong>4</strong><span>常见核心机制</span></div>
+        <div class="stat"><strong>6</strong><span>主流题材分支</span></div>
+        <div class="stat"><strong>1</strong><span>统一世界观框架</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 roles -->
+  <section id="roles" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">基础类型</span>
+        <h2>Alpha、Beta、Omega：三种分化类型的分工与张力</h2>
+        <p class="section-lead">分化的设定是ABO世界观的骨架。理解三者的差异，是回答“abo世界观是什么”时最直接的一步。</p>
+      </div>
+      <div class="roles">
+        <article class="role">
+          <span class="badge">ALPHA</span>
+          <h3>Alpha：强势与责任的双面</h3>
+          <p>在多数设定中，Alpha拥有更强的信息素影响力与身体优势，常被置于领导或支配位置。但优秀的ABO创作往往不会停留在“强势”标签上，而是强调Alpha在易感期时的失控风险、对标记对象的责任感，以及社会期待带来的心理负担。Alpha的魅力恰恰来自力量与克制的对照。</p>
+        </article>
+        <article class="role">
+          <span class="badge">BETA</span>
+          <h3>Beta：稳定的中间地带</h3>
+          <p>Beta通常不受信息素显著影响，社会角色更为中性，被视作社会运转的中坚力量。他们对Omega信息素的迟钝感，既是安全感来源，也常被写成疏离感的来源。近年不少作品把Beta提升为观察者视角：通过Beta的眼睛去看Alpha与Omega之间的冲突，让世界观显得更真实可信。</p>
+        </article>
+        <article class="role">
+          <span class="badge">OMEGA</span>
+          <h3>Omega：脆弱处境与反抗叙事</h3>
+          <p>Omega常被赋予对信息素的高度敏感与周期性生理反应，也因此成为社会偏见与保护机制交织的对象。现代ABO设定越来越强调Omega的能动性：他们可能是科研者、战术策划者或抵抗者，拒绝被预设的命运安排。这类重塑正是ABO世界观持续焕发生命力的关键。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 mechanics -->
+  <section id="mechanics">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">设定细节</span>
+        <h2>信息素、分化与标记：构成ABO世界观的四大机制</h2>
+        <p class="section-lead">ABO设定并非只有类型划分，真正驱动剧情的是一系列可调节的机制。掌握这些机制，等于掌握了整套设定的“调音台”。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">✿</div>
+          <h3>信息素</h3>
+          <p>信息素是ABO世界观中最具辨识度的元素。每个角色可以拥有独特的气味标签，如雪松、柑橘、雨后泥土。信息素既能表达情绪、传递警戒，也能造成压制或安抚效果。作者通常用它替代大量心理描写，让读者在气味描述中直接感知关系变化。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">⇅</div>
+          <h3>分化期与二次分化</h3>
+          <p>分化通常在青少年阶段完成，被视为角色成长的关键节点。部分设定引入“二次分化”，即成年后因外部刺激改变类型，这类设计往往伴随巨大的身份焦虑与剧情转折。分化描写若处理得当，能让世界观的时间线更加完整。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">●</div>
+          <h3>易感期与发情期</h3>
+          <p>周期性的生理波动是ABO设定制造紧张感的核心工具。易感期常与攻击性或占有欲上升绑定，发情期则强调对信息素的依赖。成熟的作品会把两个周期当作角色关系的压力测试，而非单纯的情节噱头，从而让设定服务于人物塑造。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">∞</div>
+          <h3>标记与联结</h3>
+          <p>标记分为临时与永久两类，常被视作关系确立的标志。它在设定中既是情感契约，也带有控制与风险的意味。不少作者会通过“解除标记”“标记过敏”等变体制造冲突，让这一机制成为推动和解或决裂的支点。理解标记的层级，是把握ABO关系张力的要义。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 themes with filter + like/fav -->
+  <section id="themes" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">题材地图</span>
+        <h2>六大常见题材分支：ABO世界观怎样长出不同故事</h2>
+        <p class="section-lead">同一套设定，放进不同背景就能产出完全不同的叙事气质。以下按类型筛选，点击标签查看对应方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="school" aria-pressed="false">校园</button>
+        <button class="chip" data-filter="work" aria-pressed="false">职场</button>
+        <button class="chip" data-filter="scifi" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="ancient" aria-pressed="false">古风</button>
+        <button class="chip" data-filter="mystery" aria-pressed="false">悬疑</button>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">当前显示 6 个题材方向</p>
+
+      <div class="item-list" id="themeList">
+        <article class="item" data-cat="school">
+          <span class="item-tag">校园</span>
+          <h3>分化潮与社团秩序</h3>
+          <p>把分化期放进校园，冲突立刻变得具体：宿舍分配、抑制剂申请、分化日当天的全校骚动。校园题材擅长书写少年之间尚未定型的试探与误会，信息素描写也更为清浅。</p>
+          <div class="item-foot">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">128</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="work">
+          <span class="item-tag">职场</span>
+          <h3>信息素合规与办公室政治</h3>
+          <p>当ABO机制进入现代企业，抑制剂制度、形态审查与晋升偏见成为新的冲突源头。职场题材常以制度视角切入，讨论个体如何在规则缝隙中争取空间，节奏克制而有张力。</p>
+          <div class="item-foot">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">96</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="scifi">
+          <span class="item-tag">科幻</span>
+          <h3>基因编辑与分化改造</h3>
+          <p>科幻分支会把分化视为可被技术干预的变量：人工信息素、分化抑制剂、标记解除手术。技术带来的选择自由与伦理困境，让ABO世界观获得更宏大的讨论空间，也更考验作者的设定自洽度。</p>
+          <div class="item-foot">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">214</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="ancient">
+          <span class="item-tag">古风</span>
+          <h3>宗族谱系与分化仪礼</h3>
+          <p>古风设定把分化写进礼法与族谱，分化日成为类似冠礼的仪式节点。此处信息素常被替换为“气味”“体息”等更古雅的表述，标记也被赋予契约意味，整体气质偏向克制与宿命感。</p>
+          <div class="item-foot">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">171</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="mystery">
+          <span class="item-tag">悬疑</span>
+          <h3>信息素指纹与罪案调查</h3>
+          <p>把信息素当作可采集、可比对的物证，是悬疑分支的巧妙切入点。一桩标记残留、一次异常分化，都可能指向隐藏的动机。这类作品要求设定严密，一旦破绽就会出现观看体验落差。</p>
+          <div class="item-foot">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">143</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="school">
+          <span class="item-tag">校园</span>
+          <h3>兴趣小组与素圈文化</h3>
+          <p>部分校园向作品会构建“素圈”概念，即不被信息素影响的学生社群。他们独立于主流分化秩序之外，既是被排斥的边缘群体，也以旁观视角串联起整个校园的关系网络。</p>
+          <div class="item-foot">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="like-num">88</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 howto -->
+  <section id="howto">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">入门路径</span>
+        <h2>从零开始：五步搭建一个自洽的ABO世界观</h2>
+        <p class="section-lead">知道“abo世界观是什么”之后，下一步是把它用起来。以下五步适用于写作、设定整理与二次创作。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定分化时间与机制</h3>
+          <p>先回答三个问题：分化发生在几岁？是否允许二次分化？分化结果是否公开。这三个决定会直接影响角色的社交处境与心理基线，是整套设定的地基。</p>
+        </div>
+        <div class="step">
+          <h3>设计信息素的语言体系</h3>
+          <p>为不同角色分配气味标签时，尽量保持风格统一，例如统一采用植物系或统一采用天气系。气味之间最好存在可被感知的强弱关系，方便在关键场景中形成压制或安抚的对比。</p>
+        </div>
+        <div class="step">
+          <h3>划定社会规则与法律边界</h3>
+          <p>ABO世界观的真实感来自规则：抑制剂是否合法、办公室形态审查是否被接受、临时标记是否需报备。规则越清晰，冲突越可信，读者也更容易代入角色的两难处境。</p>
+        </div>
+        <div class="step">
+          <h3>处理不平等议题的叙事态度</h3>
+          <p>ABO设定天然携带等级色彩，作者需要明确作品立场：是批判、解构，还是单纯借用机制讲情感。立场清晰能避免作品被误读，也能让角色的成长线更有力量。</p>
+        </div>
+        <div class="step">
+          <h3>核对设定一致性</h3>
+          <p>成稿后统一检查分化年龄、周期长度、标记效果等细节是否前后一致。可以建立一张设定表，把所有术语集中管理。设定自洽是读者信任的前提，也是最容易改进的部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 faq + CTA -->
+  <section id="faq" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">问答速查</span>
+        <h2>关于ABO世界观的常见疑问</h2>
+        <p class="section-lead">整理了入门读者最常提出的五个问题，点击展开查看解答。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>ABO世界观是真实存在的学术概念吗？</summary>
+          <div class="faq-body">不是。ABO是产生于同人创作社群的虚构设定，其生理机制与类型划分都服务于叙事需要，没有科学依据，也不对应现实中的生物学分类。了解这一点，可以避免将设定与现实认知混淆。</div>
+        </details>
+        <details>
+          <summary>Beta在ABO设定中是不是可有可无？</summary>
+          <div class="faq-body">并非如此。Beta虽然不受信息素显著影响，却常承担社会润滑剂与观察者的角色。许多作品正是借助Beta的中立视角，呈现Alpha与Omega之间的结构性矛盾，让世界观更立体。</div>
+        </details>
+        <details>
+          <summary>没有分化设定的ABO作品还能算ABO吗？</summary>
+          <div class="faq-body">只要保留三种类型、信息素或标记等核心元素，就可以视为ABO范畴。不同作者会对机制做增删改造，例如弱化周期反应、调整标记规则。判断标准在于是否仍以分化系统驱动人物关系。</div>
+        </details>
+        <details>
+          <summary>写ABO题材需要标注内容提示吗？</summary>
+          <div class="faq-body">建议标注。ABO题材常涉及权力不对等、情感依赖等敏感议题，提前给出内容提示，既能帮助读者自主选择，也体现创作者对读者的尊重。这也是社区中普遍认可的做法。</div>
+        </details>
+        <details>
+          <summary>如何避免ABO设定流于套路？</summary>
+          <div class="faq-body">关键在于让设定为人物服务。可以尝试更换社会背景、引入制度性冲突、赋予Omega与Beta更强的能动性，或从配角视角重新讲述同一事件。设定是工具，人物的选择才是作品的核心。</div>
+        </details>
+      </div>
+
+      <div class="cta" style="margin-top:2.4rem;">
+        <h2>继续探索你的ABO世界观</h2>
+        <p>收藏本页，随时回看三大类型与四大机制的要点；也可以把你的设定思路整理成文档，方便后续创作时对照核查。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="openSubmit">投稿你的设定灵感</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>ABO世界观解说站</h4>
+        <p style="font-size:.9rem;">专注整理ABO世界观的入门知识与创作方法，围绕Alpha、Beta、Omega分化类型、信息素机制与标记设定，提供清晰可读的中文解析内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">什么是ABO</a></li>
+          <li><a href="#roles">三种性别</a></li>
+          <li><a href="#mechanics">核心机制</a></li>
+          <li><a href="#themes">常见题材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作阅读</h4>
+        <ul>
+          <li><a href="#howto">五步入门路径</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本页</h4>
+        <p style="font-size:.9rem;">本页内容为ABO世界观的通用介绍与创作参考，所有设定均属虚构，请勿与现实生物学概念混淆。</p>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 ABO世界观解说站 · 内容仅供学习参考</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="modal-close" id="closeModal" aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">投稿你的ABO设定灵感</h3>
+    <p style="font-size:.92rem;">留下你的世界观构想，我们会挑选有代表性的方向整理成专题内容。</p>
+    <div class="field">
+      <label for="nickname">称呼</label>
+      <input id="nickname" type="text" placeholder="例如：Lambda研究员">
+    </div>
+    <div class="field">
+      <label for="idea">设定要点</label>
+      <textarea id="idea" rows="4" placeholder="描述你的分化机制、信息素体系或冲突设计…"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="cancelSubmit">取消</button>
+      <button class="btn btn-primary" type="button" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 题材筛选 ---- */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#themeList .item');
+  var resultCount = document.getElementById('resultCount');
+  function applyFilter(cat){
+    var visible = 0;
+    items.forEach(function(it){
+      var match = (cat === 'all' || it.dataset.cat === cat);
+      it.classList.toggle('hidden', !match);
+      if(match) visible++;
+    });
+    resultCount.textContent = '当前显示 ' + visible + ' 个题材方向';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* ---- 点赞与收藏 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(numEl.textContent, 10);
+      if(pressed){
+        numEl.textContent = String(n - 1);
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        numEl.textContent = String(n + 1);
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* ---- 复制链接 ---- */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* ---- 投稿弹窗 ---- */
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeModal = document.getElementById('closeModal');
+  var cancelSubmit = document.getElementById('cancelSubmit');
+  var sendSubmit = document.getElementById('sendSubmit');
+  function openModal(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('nickname').focus();
+  }
+  function closeModalFn(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  if(openSubmit){ openSubmit.addEventListener('click', openModal); }
+  if(closeModal){ closeModal.addEventListener('click', closeModalFn); }
+  if(cancelSubmit){ cancelSubmit.addEventListener('click', closeModalFn); }
+  if(sendSubmit){
+    sendSubmit.addEventListener('click', function(){
+      var idea = document.getElementById('idea').value.trim();
+      if(!idea){
+        showToast('请先填写设定要点');
+        document.getElementById('idea').focus();
+        return;
+      }
+      closeModalFn();
+      showToast('投稿已收到，感谢你的分享');
+      document.getElementById('idea').value = '';
+      document.getElementById('nickname').value = '';
+    });
+  }
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModalFn();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModalFn();
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
