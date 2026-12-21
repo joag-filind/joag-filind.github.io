@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老攻在外做0_猫猫虫啊_原创故事连载_同人创作</title>
+<meta name="description" content="猫猫虫啊原创连载《老攻在外做0》官方主页，讲述强势攻气男友在外意外做0的轻松都市爱情故事，含人物档案、章节更新与读者互动。">
+<meta name="keywords" content="老攻在外做0,猫猫虫啊,原创小说,都市爱情,连载">
+<meta name="author" content="猫猫虫啊">
+<meta property="og:title" content="老攻在外做0_猫猫虫啊_原创故事连载">
+<meta property="og:description" content="猫猫虫啊原创连载《老攻在外做0》，轻松治愈的都市爱情故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-deep:#1d4d49;
+  --brand-soft:#d7ece9;
+  --accent:#c9663f;
+  --accent-soft:#f7e2d7;
+  --ink:#1c2523;
+  --ink-2:#4a5654;
+  --paper:#f6f9f8;
+  --card:#ffffff;
+  --line:#dbe6e4;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(29,77,73,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo .dot{width:1.5rem;height:1.5rem;border-radius:50%;background:radial-gradient(circle at 32% 30%,#5aa39d,var(--brand-deep));box-shadow:inset 0 0 0 3px rgba(255,255,255,.5)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.main a{padding:.45rem .7rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);
+  color:var(--brand-deep);font-size:1rem;padding:.4rem .8rem;border-radius:10px;cursor:pointer;
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eaf5f3 0%,#f7fdfb 45%,#fdeee5 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero h1{
+  font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.25;margin:0 0 .9rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand-deep);background:linear-gradient(transparent 62%,var(--brand-soft) 0)}
+.lead{font-size:1.05rem;color:var(--ink-2);max-width:46ch}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem;padding:0;list-style:none}
+.tags li{background:var(--card);border:1px solid var(--line);color:var(--brand-deep);font-size:.85rem;padding:.25rem .75rem;border-radius:999px}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  padding:.72rem 1.3rem;border-radius:999px;font:inherit;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,106,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-art figcaption{font-size:.82rem;color:var(--ink-2);margin-top:.6rem;text-align:center}
+.quote-card{
+  position:absolute;left:-1rem;bottom:-1.2rem;background:#fff;border-radius:14px;
+  padding:.8rem 1rem;box-shadow:var(--shadow);max-width:15rem;font-size:.88rem;color:var(--brand-deep);border:1px solid var(--line);
+}
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin:0 0 .5rem}
+h2{font-size:clamp(1.4rem,2.3vw,2rem);line-height:1.32;margin:0 0 .6rem}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcdcd7}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.3rem 0 0}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.1em}
+/* cast */
+.cast{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.person{display:grid;grid-template-columns:7.2rem 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;align-items:start}
+.person img{border-radius:12px;aspect-ratio:1/1;object-fit:cover}
+.person h3{margin:.1rem 0 .2rem}
+.person .role{font-size:.82rem;color:var(--accent);font-weight:700}
+.person p{margin:.4rem 0 0;font-size:.92rem;color:var(--ink-2)}
+/* chapter filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.88rem;
+  padding:.38rem .9rem;border-radius:999px;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.chapter:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.chapter .meta{font-size:.78rem;color:var(--ink-2);display:flex;justify-content:space-between;gap:.5rem}
+.chapter .kind{color:var(--brand-deep);font-weight:800}
+.chapter p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.chapter .actions{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.82rem;
+  padding:.28rem .7rem;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#9c4522;font-weight:700}
+.act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+/* search */
+.searchbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.searchbar input{
+  flex:1 1 15rem;font:inherit;padding:.62rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);
+}
+.searchbar input::placeholder{color:#8a9895}
+.hint{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem;min-height:1.4em}
+/* faq */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;list-style:none;position:relative;
+  padding-right:2.6rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.25rem;font-weight:600;transition:transform .2s ease;
+}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+/* stats strip */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.strip div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem}
+.strip strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.strip span{font-size:.85rem;color:var(--ink-2)}
+/* footer */
+footer.site{background:var(--brand-deep);color:#d9eae8;padding:2.8rem 0 1.4rem;margin-top:1rem}
+footer.site a{color:#eaf6f4}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;display:grid;gap:.4rem}
+footer p{font-size:.9rem;color:#bfd8d5;margin:.4rem 0 0}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#a8c6c2;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between}
+/* floating */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px);background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(20,38,36,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:90}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:560px;width:100%;padding:1.6rem;box-shadow:var(--shadow);max-height:86vh;overflow:auto}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-box .actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .chapters{grid-template-columns:repeat(2,1fr)}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:inline-block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.7rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.6rem .8rem}
+  .hero-grid{grid-template-columns:1fr;padding:2.2rem 0 2.6rem;gap:1.6rem}
+  .quote-card{position:static;margin-top:.8rem;max-width:none}
+  .g3,.g2,.cast,.chapters{grid-template-columns:1fr}
+  .person{grid-template-columns:5.4rem 1fr}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="猫猫虫啊 首页"><span class="dot" aria-hidden="true"></span>猫猫虫啊</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">故事简介</a></li>
+        <li><a href="#cast">人物档案</a></li>
+        <li><a href="#chapters">章节更新</a></li>
+        <li><a href="#notes">创作手记</a></li>
+        <li><a href="#faq">读者问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">猫猫虫啊 · 原创连载</p>
+        <h1>老攻在外做0：<em>那个横着走的人，也会被自己一路打脸</em></h1>
+        <p class="lead">《老攻在外做0》是作者猫猫虫啊在2026年持续更新的都市轻喜剧爱情故事。陈砚是所有人都认定的强势一方，直到他在一次意外的深夜救场里，遇见了那个只抬眼看他一眼、就把气场全数拿走的人。故事讲的不是谁更强，而是两个都很要面子的人，如何在日常里慢慢学会把软弱交给对方。</p>
+        <ul class="tags">
+          <li>都市爱情</li>
+          <li>强强对抗</li>
+          <li>轻松日常</li>
+          <li>双向救赎</li>
+          <li>2026新篇</li>
+        </ul>
+        <div class="cta">
+          <a class="btn btn-primary" href="#chapters">查看章节更新</a>
+          <a class="btn btn-ghost" href="#cast">认识几位主角</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的城市街道，铺着暖色灯光，呼应《老攻在外做0》的都市夜景氛围" width="900" height="600" loading="eager">
+        <figcaption>《老攻在外做0》故事主场景：灯还亮着的城市夜晚</figcaption>
+        <div class="quote-card">“我这辈子最没防备的一次，是那天他递过来一杯温水。”</div>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">故事简介</p>
+        <h2>关于《老攻在外做0》你想先知道的三件事</h2>
+        <p>很多读者第一次点进来，都是被标题里的反差吸引。猫猫虫啊在《老攻在外做0》里没有把这份反差写成笑话，而是让它成为两个人重新认识自己的入口。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>设定的核心：气场与位置的错位</h3>
+          <p>陈砚在朋友圈里一直是那个拍板的人，说话干脆、决定果断，身边朋友甚至私下喊他“定海神针”。可在一次帮朋友收尾的混乱夜晚，他遇见了性格同样强硬的沈迟。沈迟不争、不抢，只是把每件事都做得很稳，让陈砚第一次意识到，被照顾这件事并不等于失势。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>猫猫虫啊的写法：把日常写得有分量</h3>
+          <p>作者猫猫虫啊习惯用生活琐事推进感情：一份多加葱的汤面、一把被顺走的伞、一句“你先睡我收拾”，这些细节构成了《老攻在外做0》的主要质感。故事里的甜不靠大声宣布，而靠一件件被记住的小事慢慢积累。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>更新节奏与阅读方式</h3>
+          <p>《老攻在外做0》按照“主线推进 + 番外插曲”的双轨方式更新，主线每两周推进一程，番外用朋友视角补齐边角故事。读者可以在本页的章节区按类型筛选，把想看的先收藏起来，慢慢读。</p>
+        </article>
+      </div>
+      <div class="strip" style="margin-top:1.6rem">
+        <div><strong>6</strong><span>已公开章节</span></div>
+        <div><strong>2</strong><span>连载季计划</span></div>
+        <div><strong>4</strong><span>核心人物</span></div>
+        <div><strong>2026</strong><span>全新迭代</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cast" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">人物档案</p>
+        <h2>《老攻在外做0》里值得你记住的四个人</h2>
+        <p>人物是这类故事的地基。猫猫虫啊在《老攻在外做0》中把四个角色都写成了有自己节奏的人，他们不是谁的附属，而是在互相影响中逐渐找到位置。</p>
+      </div>
+      <div class="cast">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=70" alt="陈砚人物配图：侧脸与暖光，象征《老攻在外做0》中沉稳的男性主角气质" width="400" height="400" loading="lazy">
+          <div>
+            <span class="role">陈砚 · 被朋友叫作“老攻”的那个人</span>
+            <h3>习惯替所有人做决定</h3>
+            <p>三十岁出头，做项目统筹，最擅长在混乱里找到顺序。他的强势是效率长出来的，不是天生的。故事前半段他始终不肯承认自己也想要被接住，直到发现沈迟从来不问“你需要吗”，只是直接做了。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=70" alt="沈迟人物配图：窗边侧影，呼应《老攻在外做0》中克制而坚定的另一位主角" width="400" height="400" loading="lazy">
+          <div>
+            <span class="role">沈迟 · 安静但从不退让</span>
+            <h3>把事做稳，再谈别的</h3>
+            <p>话少，判断快。在《老攻在外做0》里，沈迟是最清楚陈砚在硬撑的人。他有一套自己的温柔方式：不评价、不劝解，只在陈砚快要扛不住的时候把重量分掉一半，然后用一句轻描淡写的话把气氛拉回来。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=70" alt="林可人物配图：明亮的半身像，代表《老攻在外做0》中直率的旁观朋友" width="400" height="400" loading="lazy">
+          <div>
+            <span class="role">林可 · 全场最清醒的助攻</span>
+            <h3>嘴上不饶人，手里总留余地</h3>
+            <p>陈砚多年的朋友，也是《老攻在外做0》里推动情节的那双手。她看穿一切却从不当场揭穿，只会在关键时刻把两个不对付的人关进同一辆车里。她的台词是全书节奏最快的一段。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=70" alt="周宁人物配图：微笑的年轻面孔，对应《老攻在外做0》中负责补位的后辈角色" width="400" height="400" loading="lazy">
+          <div>
+            <span class="role">周宁 · 新来的后辈</span>
+            <h3>看着最没威胁，其实最认真</h3>
+            <p>刚入行的年轻人，负责把故事里那些被忽略的细节捡起来。在《老攻在外做0》的番外中，周宁的视角常常补上主线没来得及交代的部分，读者也借着他的眼睛看清两位主角的改变。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">章节更新</p>
+        <h2>《老攻在外做0》已公开章节列表</h2>
+        <p>按类型筛选你想看的章节，也可以直接用关键词搜索。《老攻在外做0》的每一次更新都会在这一区域同步，喜欢的一章别忘了点收藏。</p>
+      </div>
+      <div class="searchbar">
+        <input type="search" id="searchInput" placeholder="搜索章节标题、人物或情节关键词，例如：汤面、深夜、番外" aria-label="搜索章节">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="hint" id="hint" role="status" aria-live="polite">共 6 个章节，当前显示全部。</p>
+      <div class="filters" id="filters" role="group" aria-label="章节类型筛选">
+        <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="主线" aria-pressed="false">主线</button>
+        <button class="chip" type="button" data-tag="番外" aria-pressed="false">番外</button>
+        <button class="chip" type="button" data-tag="日常" aria-pressed="false">日常</button>
+      </div>
+      <div class="chapters" id="chapters">
+        <article class="chapter" data-tag="主线" data-key="第1章 深夜救场 陈砚 沈迟 温水 面子">
+          <div class="meta"><span class="kind">主线 · 第1章</span><span>12-03 更新</span></div>
+          <h3>深夜救场</h3>
+          <p>陈砚替朋友收拾烂摊子，第一次在陌生人面前承认自己累了。沈迟递过来的那杯温水，让《老攻在外做0》的故事从这一晚开始拐弯。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞此章">♥ <span>128</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="chapter" data-tag="主线" data-key="第2章 备用钥匙 汤面 加葱 同居 沈迟">
+          <div class="meta"><span class="kind">主线 · 第2章</span><span>11-26 更新</span></div>
+          <h3>备用钥匙</h3>
+          <p>一把莫名其妙留在桌上的备用钥匙，让两人的生活开始交叠。沈迟煮的面总要多放一勺葱，陈砚说这是多余，却每次都吃完了。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞此章">♥ <span>96</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="chapter" data-tag="日常" data-key="第3章 雨天 伞 争论 地铁 面子">
+          <div class="meta"><span class="kind">日常 · 第3章</span><span>11-18 更新</span></div>
+          <h3>伞只有一把</h3>
+          <p>清早的雨下得不讲道理，两人站在门口为“谁撑伞”僵持了三十秒。猫猫虫啊在这里写下了《老攻在外做0》里最活泼的一段对话。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞此章">♥ <span>74</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="chapter" data-tag="番外" data-key="番外 林可 视角 助攻 车 吐槽">
+          <div class="meta"><span class="kind">番外 · 林可视角</span><span>11-10 更新</span></div>
+          <h3>关在一辆车里的三十公里</h3>
+          <p>林可坚持要开车送他们去城郊办事，全程拒绝调解。绕路绕得理直气壮，她只是想让两人在密闭空间里把话说完。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞此章">♥ <span>61</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="chapter" data-tag="主线" data-key="第4章 出差 酒店 争吵 误会 沈迟 陈砚">
+          <div class="meta"><span class="kind">主线 · 第4章</span><span>11-02 更新</span></div>
+          <h3>出差第二天</h3>
+          <p>一次临时出差让两人的沟通彻底断线。陈砚在酒店走廊里来回踱步，才明白有些话不能等“回去再说”。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞此章">♥ <span>88</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="chapter" data-tag="番外" data-key="番外 周宁 视角 后辈 观察 细节">
+          <div class="meta"><span class="kind">番外 · 周宁视角</span><span>10-24 更新</span></div>
+          <h3>新来的看得很清楚</h3>
+          <p>周宁是第一个注意到两位前辈说话方式在变化的人。他用最普通的口吻，记录了《老攻在外做0》里最安静的一段成长。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞此章">♥ <span>53</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">创作手记</p>
+        <h2>猫猫虫啊谈《老攻在外做0》的写作思路</h2>
+        <p>作者在每卷结束后会留下一小段手记，说明人物变化与下阶段的推进方向，这里整理其中几则供读者参考。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="num">手记 · 一</span>
+          <h3>为什么把“在外做0”写成关系里的重新分配</h3>
+          <p>《老攻在外做0》的标题看起来有玩笑成分，但猫猫虫啊想写的其实是一种关系的再平衡。现实里的两个人常常默认了谁强谁弱，久了连自己都相信。故事让陈砚在不同场合被放到另一个位置，不是为了让他难堪，而是让他知道，接受照顾和保持主动权可以同时存在。</p>
+        </article>
+        <article class="card">
+          <span class="num">手记 · 二</span>
+          <h3>关于人物的“不解释”</h3>
+          <p>沈迟的沉默在《老攻在外做0》中是刻意设计的。很多情感关系里的误会来自过度解释，而真正的默契发生在没有说明白之前。作者让沈迟只管做事，把判断留给读者：他愿不愿意留下，比他说了多少话更能说明问题。</p>
+        </article>
+        <article class="card">
+          <span class="num">手记 · 三</span>
+          <h3>日常细节的分量</h3>
+          <p>汤面多一勺葱、伞忘了收、备用钥匙放在玄关的同一个位置，《老攻在外做0》的推进几乎全靠这些小事。猫猫虫啊相信，感情的可信度来自重复出现的生活痕迹，而不是剧烈的转折。读者记住的往往是这些不起眼的物件。</p>
+        </article>
+        <article class="card">
+          <span class="num">手记 · 四</span>
+          <h3>第二季会走向哪里</h3>
+          <p>《老攻在外做0》第二季会把视角更多交给两位主角的共同决定：如何把各自的工作与生活安排到一起。故事不会突然变沉重，仍然保持轻松口吻，只是把矛盾往更真实的层面推一点，让“在一起”这件事有具体的重量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">读者问答</p>
+        <h2>关于《老攻在外做0》的常见问题</h2>
+        <p>点击问题即可展开答案，内容根据读者近期留言整理。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>《老攻在外做0》每周什么时候更新？</summary>
+          <p>主线每两周更新一次，固定在周四晚上；番外插曲视情况在两周之间插入。猫猫虫啊会在主线的更新公告里同步下一章的预告方向，方便读者安排阅读时间。</p>
+        </details>
+        <details>
+          <summary>没看过前面的章节，可以从中间读吗？</summary>
+          <p>可以。每一章开头都保留了简短的情境提示，便于新读者理解。不过《老攻在外做0》的人物关系有渐进变化，建议至少先读第1章和第2章，再跳到后面的章节。</p>
+        </details>
+        <details>
+          <summary>《老攻在外做0》里的番外和主线冲突吗？</summary>
+          <p>不会。番外采用配角视角补充细节，故事时间线与主线严格对齐。猫猫虫啊在写作时会把番外涉及的物件、日期都记在时间轴上，保证读者无论按哪种顺序读都不会混乱。</p>
+        </details>
+        <details>
+          <summary>页面上的收藏和点赞会保存吗？</summary>
+          <p>当前页面的点赞与收藏为本地交互效果，用于标记你正在关注的章节，刷新后不会保留。复制链接与分享则会立即生效，方便你把喜欢的章节发给朋友。</p>
+        </details>
+        <details>
+          <summary>如何联系作者反馈阅读感受？</summary>
+          <p>可以通过页脚的投稿入口提交意见，猫猫虫啊会定期整理读者留言。若发现错别字或时间线疑问，也欢迎一并说明具体章节，方便核对与修订。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>猫猫虫啊</h3>
+        <p>《老攻在外做0》是猫猫虫啊的原创连载作品，围绕都市里的两位主角展开，讲述强势与柔软如何在同一段关系里共处。感谢每一位读者的阅读与留言。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#story">故事简介</a></li>
+          <li><a href="#cast">人物档案</a></li>
+          <li><a href="#chapters">章节更新</a></li>
+          <li><a href="#notes">创作手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者入口</h3>
+        <ul>
+          <li><button class="act" type="button" id="submitBtn" style="color:#eaf6f4;border-color:rgba(255,255,255,.35);background:transparent">投稿与反馈</button></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 猫猫虫啊 · 《老攻在外做0》原创故事专页</span>
+      <span>内容创作于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p>谢谢你想和猫猫虫啊说说《老攻在外做0》。请写下你关注的章节与具体想法，比如人物关系的判断、情节的疑问，或是希望第二季出现的日常片段。反馈会在每期更新公告中集中回应。</p>
+    <p id="modalExtra" hidden></p>
+    <div class="actions">
+      <button class="btn btn-primary" type="button" id="modalOk">我知道了</button>
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('chapters');
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.chapter'));
+  var hint = document.getElementById('hint');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeTag = 'all';
+  var keyword = '';
+
+  function apply(){
+    var shown = 0;
+    items.forEach(function(item){
+      var tagOk = (activeTag === 'all') || item.dataset.tag === activeTag;
+      var key = (item.dataset.key + ' ' + item.textContent).toLowerCase();
+      var kwOk = !keyword || key.indexOf(keyword) !== -1;
+      var ok = tagOk && kwOk;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var emptyEl = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!emptyEl){
+        emptyEl = document.createElement('div');
+        emptyEl.className = 'empty';
+        grid.appendChild(emptyEl);
+      }
+      emptyEl.textContent = '没有找到匹配的章节，试试更换关键词，或点击“全部”查看《老攻在外做0》的所有章节。';
+    } else if(emptyEl){
+      emptyEl.remove();
+    }
+    var parts = [];
+    if(activeTag !== 'all') parts.push('类型：' + activeTag);
+    if(keyword) parts.push('关键词：“' + keyword + '”');
+    hint.textContent = '共 ' + items.length + ' 个章节，当前显示 ' + shown + ' 个' + (parts.length ? '（' + parts.join('，') + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      apply();
+    });
+  });
+
+  function doSearch(){
+    keyword = input.value.trim().toLowerCase();
+    apply();
+    if(keyword){ toast('已按关键词筛选《老攻在外做0》章节'); }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('input', function(){
+    if(input.value.trim() === ''){ keyword = ''; apply(); }
+  });
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = num - 1;
+        toast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        span.textContent = num + 1;
+        toast('已点赞这一章');
+      }
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '收藏' : '已收藏';
+      toast(saved ? '已取消收藏' : '已加入收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var title = btn.closest('.chapter').querySelector('h3').textContent;
+      var link = location.href.split('#')[0] + '#chapters';
+      var done = function(){ toast('已复制《' + title + '》的链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ toast('复制失败，请手动复制地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(err){ toast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var submitBtn = document.getElementById('submitBtn');
+  function openModal(title, extra){
+    document.getElementById('modalTitle').textContent = title;
+    var ex = document.getElementById('modalExtra');
+    if(extra){ ex.textContent = extra; ex.hidden = false; } else { ex.hidden = true; }
+    modal.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  submitBtn.addEventListener('click', function(){
+    openModal('投稿与反馈', '你的留言会进入猫猫虫啊的读者意见箱，下次更新公告里会挑选部分回应。');
+  });
+  document.getElementById('modalOk').addEventListener('click', function(){ closeModal(); toast('感谢反馈，已记录'); });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "猫猫虫啊",
+  "url": "https://maomaochong.example/laogong-zaishizu0",
+  "description": "猫猫虫啊原创连载《老攻在外做0》官方专页，含故事简介、人物档案、章节更新与读者互动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "猫猫虫啊"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "老攻在外做0",
+    "creator": {
+      "@type": "Person",
+      "name": "猫猫虫啊"
+    },
+    "genre": "都市爱情",
+    "inLanguage": "zh-CN",
+    "datePublished": "2026-12-03"
+  }
+}
+</script>
+</body>
+</html>
